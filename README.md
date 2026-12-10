@@ -4,7 +4,7 @@
 
 
 
-\## Racha's contribution: Dataset Preparation and HOG Feature Extraction
+\## Dataset Preparation and HOG Feature Extraction
 
 
 
